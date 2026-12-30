@@ -1,0 +1,7 @@
+{
+  "name": "a-little-snow-day",
+  "version": "2.0.0",
+  "private": true,
+  "scripts": { "dev": "wrangler dev", "deploy": "wrangler deploy" },
+  "devDependencies": { "wrangler": "^4.45.0" }
+}
